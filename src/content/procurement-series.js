@@ -1,12 +1,7 @@
 import { procurementSeriesMeta } from "./procurement-series-meta.js";
 
-export const procurementSeries = {
-  towelRange: { slug: "private-label-golf-towels-pro-shop-product-range", family: "towels" },
-  towelLogos: { slug: "custom-golf-towel-logos-embroidery-vs-printing", family: "towels" },
-  capReorders: { slug: "reordering-custom-golf-caps-brand-consistency", family: "caps" },
-  capVersions: { slug: "custom-golf-caps-multiple-logo-versions", family: "caps" },
-  mascotRange: { slug: "mascot-plush-golf-headcover-collection-variants", family: "plush" },
-};
+import { procurementSeries } from "./procurement-series-config.js";
+export { procurementSeries };
 const localePrefixes = { en: "", ko: "/ko", "fr-CA": "/fr-ca", ja: "/ja", de: "/de" };
 const labels = { en: "PRODUCT BUYING GUIDE", ko: "제품 구매 가이드", "fr-CA": "GUIDE D’ACHAT", ja: "製品購入ガイド", de: "PRODUKTRATGEBER" };
 export function seriesArticleKey(route) {

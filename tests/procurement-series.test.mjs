@@ -19,9 +19,9 @@ test("source Markdown, generated articles and accepted English revisions stay al
   for (const locale of locales) {
     const dir = new URL(`../content/procurement-series/${locale}/`,import.meta.url);
     const files = (await readdir(dir)).filter(file=>file.endsWith(".md")).sort();
-    assert.equal(files.length,5);
-    for (const [i,key] of Object.keys(procurementSeries).entries()) {
-      const markdown = await readFile(new URL(files[i],dir),"utf8");
+    assert.equal(files.length,Object.keys(procurementSeries).length);
+    for (const key of Object.keys(procurementSeries)) {
+      const markdown = await readFile(new URL(procurementSeries[key].sourceFile,dir),"utf8");
       const {article,meta} = parseArticle(markdown);
       assert.deepEqual(article,copies[locale].articles[key],`${locale}/${key}: regenerate the source`);
       assert.equal(meta.seo_title,procurementSeriesMeta[locale][key].title);
@@ -35,6 +35,12 @@ test("source Markdown, generated articles and accepted English revisions stay al
       // Keep topic coverage and FAQ count; native prose may use different paragraph lengths.
       const structure = a => ({ sections:a.sections.map(s=>({title:s.title})), faqs:a.faqs });
       assert.deepEqual(compareShape(structure(copies.en.articles[key]),structure(article)),[],`${locale}/${key}`);
+      // The earlier German batch uses a different table layout.
+      // New additions retain the source table layout as well as the section coverage.
+      if (Number.parseInt(procurementSeries[key].sourceFile,10) >= 6) {
+        const tables = a => a.sections.filter(s=>s.table).map(s=>s.table);
+        assert.deepEqual(compareShape(tables(copies.en.articles[key]),tables(article)),[],`${locale}/${key}: table coverage`);
+      }
       assert.ok(article.sections.every(s=>s.title && (s.paragraphs.length || s.table?.rows.length || s.after?.length)));
     }
   }
@@ -46,9 +52,9 @@ test("preparation never marks unchanged translations current after a text-only E
   assert.deepEqual(nextTranslationState(previous,"english-new","translation-new"),{sourceHash:"english-new",targetHash:"translation-new"});
 });
 
-test("25 article pages expose localized navigation, FAQs, product links and inquiry context", async () => {
+test("all series article pages expose localized navigation, FAQs, product links and inquiry context", async () => {
   const routes = Object.values(siteRoutes).filter(seriesArticleKey);
-  assert.equal(routes.length,25);
+  assert.equal(routes.length,Object.keys(procurementSeries).length * locales.length);
   const sitemap = await readFile(new URL("../public/sitemap.xml",import.meta.url),"utf8");
   for (const route of routes) {
     const locale = route.lang ?? "en", key = seriesArticleKey(route);

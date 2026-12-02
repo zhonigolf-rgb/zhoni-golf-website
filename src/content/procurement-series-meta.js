@@ -30,6 +30,36 @@ export const procurementSeriesMeta = {
       "description": "Develop a recognisable mascot headcover collection by separating fixed character features from colour, expression and construction variants. Plan samples and packing by version.",
       "keyword": "custom mascot golf headcovers",
       "cta": ""
+    },
+    "towelAttachments": {
+      "title": "Custom Magnetic Golf Towels vs Clip Towels | ZHONI",
+      "description": "Compare custom magnetic golf towels and clip towels by attachment point, removal routine, hanging length and logo display. Choose a useful direction for your brand.",
+      "keyword": "custom magnetic golf towels",
+      "cta": "SEND YOUR TOWEL REFERENCE"
+    },
+    "towelSizes": {
+      "title": "Custom Golf Towel Sizes: Compact to Caddy Formats | ZHONI",
+      "description": "Choose custom golf towel sizes around cleaning area, hanging length, folds and logo visibility. Compare compact, everyday bag and larger caddy-style formats.",
+      "keyword": "custom golf towel sizes",
+      "cta": "SEND YOUR SIZE REFERENCE"
+    },
+    "capRetail": {
+      "title": "Private Label Golf Hats: Labels, Tags & Retail Details | ZHONI",
+      "description": "Build private label golf hats beyond the front logo. Plan inside labels, sweatband branding, hangtags, article codes and presentation around the finished cap.",
+      "keyword": "private label golf hats",
+      "cta": "SEND YOUR CAP AND BRAND REFERENCES"
+    },
+    "visors": {
+      "title": "Custom Golf Visors: Fit, Logos & Product Selection | ZHONI",
+      "description": "Choose custom golf visors by front height, brim, sweatband, adjustment and logo space. Build a clear product brief around the intended wearer and brand style.",
+      "keyword": "custom golf visors",
+      "cta": "SEND YOUR VISOR REFERENCE"
+    },
+    "plushFunction": {
+      "title": "Custom Plush Golf Headcovers: From Character to Cover | ZHONI",
+      "description": "Turn a character or plush reference into a golf headcover. Plan club space, opening, lining, support and recognisable proportions around actual use.",
+      "keyword": "custom plush golf headcovers",
+      "cta": "SEND YOUR CHARACTER AND TARGET CLUB"
     }
   },
   "ko": {
@@ -62,6 +92,36 @@ export const procurementSeriesMeta = {
       "description": "캐릭터 공통 특징과 색상, 표정, 클럽별 변화를 나눠 플러시 골프 헤드커버 시리즈를 구성하고 샘플과 포장을 버전에 연결합니다.",
       "keyword": "맞춤 마스코트 골프 헤드커버",
       "cta": "캐릭터와 원하는 변형 보내기"
+    },
+    "towelAttachments": {
+      "title": "자석 골프 타월과 카라비너 타월 선택 가이드 | ZHONI",
+      "description": "맞춤 골프 타월의 자석과 카라비너를 부착 위치, 탈착 동작, 걸리는 길이, 로고 노출과 포장으로 비교하고 제품 방향을 정합니다.",
+      "keyword": "맞춤 자석 골프 타월",
+      "cta": "타월 참고 이미지 보내기"
+    },
+    "towelSizes": {
+      "title": "맞춤 골프 타월 크기: 소형부터 캐디형까지 | ZHONI",
+      "description": "사용 면적, 걸리는 길이, 접힘과 로고 노출로 소형·일상용·대형 캐디 타월을 비교하고 필요한 규격을 정합니다.",
+      "keyword": "맞춤 골프 타월 사이즈",
+      "cta": "원하는 크기의 참고 보내기"
+    },
+    "capRetail": {
+      "title": "자체 브랜드 골프 모자: 안쪽 라벨과 판매 마감 | ZHONI",
+      "description": "골프 모자의 내부 라벨, 땀받이, 봉제선 테이프, 행택, 상품 코드와 포장을 정리해 완성도 있는 자체 브랜드 제품을 기획합니다.",
+      "keyword": "자체 브랜드 골프 모자",
+      "cta": "모자와 브랜드 참고 보내기"
+    },
+    "visors": {
+      "title": "맞춤 골프 바이저: 핏과 자수 로고 선택 | ZHONI",
+      "description": "골프 바이저의 앞 높이, 챙, 땀받이, 뒤 조절부와 로고 면적을 함께 비교해 착용 대상과 브랜드에 맞는 제품을 정합니다.",
+      "keyword": "맞춤 골프 바이저",
+      "cta": "바이저 참고 보내기"
+    },
+    "plushFunction": {
+      "title": "캐릭터를 골프 헤드커버로 만드는 구조 선택 | ZHONI",
+      "description": "인형 참고를 골프 헤드커버로 발전시키는 내부 공간, 입구, 안감, 지지 구조와 캐릭터 비율을 클럽 사용 방식과 함께 정합니다.",
+      "keyword": "맞춤 플러시 골프 헤드커버",
+      "cta": "캐릭터와 사용할 클럽 보내기"
     }
   },
   "fr-CA": {
@@ -94,6 +154,36 @@ export const procurementSeriesMeta = {
       "description": "Développez une collection reconnaissable de couvre-bâtons mascotte : caractéristiques communes, couleurs, expressions, bâtons visés, versions et emballages.",
       "keyword": "couvre-bâtons de golf mascotte personnalisés",
       "cta": "ENVOYER VOTRE MASCOTTE ET SES VARIANTES"
+    },
+    "towelAttachments": {
+      "title": "Serviettes de golf magnétiques ou à mousqueton | ZHONI",
+      "description": "Comparez les serviettes de golf magnétiques et à mousqueton selon la fixation, la prise en main, la longueur suspendue et la visibilité du logo.",
+      "keyword": "serviettes de golf magnétiques personnalisées",
+      "cta": "ENVOYER VOTRE MODÈLE DE SERVIETTE"
+    },
+    "towelSizes": {
+      "title": "Dimensions des serviettes de golf personnalisées | ZHONI",
+      "description": "Choisissez le format compact, quotidien ou grand format de votre serviette de golf selon la surface utile, la suspension, le pli et le logo visible.",
+      "keyword": "dimensions serviettes de golf personnalisées",
+      "cta": "ENVOYER VOTRE RÉFÉRENCE DE FORMAT"
+    },
+    "capRetail": {
+      "title": "Casquettes de marque privée : étiquettes et présentation | ZHONI",
+      "description": "Préparez des casquettes de golf de marque privée avec étiquette intérieure, bandeau, étiquette volante, code d’article et emballage adaptés au produit.",
+      "keyword": "casquettes de golf de marque privée",
+      "cta": "ENVOYER VOS RÉFÉRENCES DE CASQUETTE ET DE MARQUE"
+    },
+    "visors": {
+      "title": "Visières de golf personnalisées : ajustement et logo | ZHONI",
+      "description": "Choisissez une visière de golf selon la hauteur avant, la palette, le bandeau, le réglage et l’espace du logo pour préparer une demande précise.",
+      "keyword": "visières de golf personnalisées",
+      "cta": "ENVOYER VOTRE MODÈLE DE VISIÈRE"
+    },
+    "plushFunction": {
+      "title": "Du personnage au couvre-bâton en peluche | ZHONI",
+      "description": "Transformez une référence de personnage en couvre-bâton : volume intérieur, ouverture, doublure, soutien, proportions et manipulation du produit.",
+      "keyword": "couvre-bâtons de golf en peluche personnalisés",
+      "cta": "ENVOYER LE PERSONNAGE ET LE BÂTON VISÉ"
     }
   },
   "ja": {
@@ -126,6 +216,36 @@ export const procurementSeriesMeta = {
       "description": "キャラクターの共通特徴と色、表情、クラブ別変更を分け、ぬいぐるみヘッドカバーのシリーズ、サンプル、梱包を企画します。",
       "keyword": "オリジナルマスコット ゴルフヘッドカバー",
       "cta": "キャラクターと希望のバリエーションを送る"
+    },
+    "towelAttachments": {
+      "title": "マグネット式とカラビナ式ゴルフタオルの選び方 | ZHONI",
+      "description": "オリジナルゴルフタオルの固定方法を、取付位置、着脱、垂れ下がる長さ、ロゴと梱包から比較し、用途に合う方向を選びます。",
+      "keyword": "オリジナル マグネット ゴルフタオル",
+      "cta": "タオルの参考を送る"
+    },
+    "towelSizes": {
+      "title": "ゴルフタオルのサイズ選び：小型からキャディ型 | ZHONI",
+      "description": "使用面積、垂れる長さ、折りとロゴを基準に小型・日常用・大型キャディタオルを比較し、オリジナル品の寸法を選びます。",
+      "keyword": "オリジナル ゴルフタオル サイズ",
+      "cta": "サイズの参考を送る"
+    },
+    "capRetail": {
+      "title": "オリジナルゴルフ帽子の内側ラベル・下げ札・売場仕上げ | ZHONI",
+      "description": "ゴルフキャップの内側ラベル、汗止め、テープ、下げ札、品番と梱包を整理し、自社ブランドの商品としてまとめます。",
+      "keyword": "プライベートブランド ゴルフキャップ",
+      "cta": "キャップとブランドの参考を送る"
+    },
+    "visors": {
+      "title": "オリジナルゴルフバイザーの形・フィット・ロゴ | ZHONI",
+      "description": "ゴルフバイザーの前高さ、つば、汗止め、後部調整とロゴ面を比較し、着用者とブランドに合う仕様を選びます。",
+      "keyword": "オリジナル ゴルフバイザー",
+      "cta": "バイザーの参考を送る"
+    },
+    "plushFunction": {
+      "title": "キャラクターをぬいぐるみヘッドカバーにする設計 | ZHONI",
+      "description": "ぬいぐるみ参考をゴルフ用品へ発展させる内部空間、開口、保護用裏地、支え、比率と着脱を対象クラブと合わせて考えます。",
+      "keyword": "オリジナル ぬいぐるみヘッドカバー",
+      "cta": "キャラクターと対象クラブを送る"
     }
   },
   "de": {
@@ -158,6 +278,36 @@ export const procurementSeriesMeta = {
       "description": "Eine individuelle Maskottchen-Headcover-Kollektion planen: gemeinsame Figur, Farben, Formen, Clubbezug, Variantenrollen, Muster und Verpackung.",
       "keyword": "individuelle Maskottchen Golf Headcover",
       "cta": "Eigene Figur und Variantenidee senden"
+    },
+    "towelAttachments": {
+      "title": "Golfhandtücher mit Magnet oder Karabiner wählen | ZHONI",
+      "description": "Magnetische Golfhandtücher und Karabiner-Modelle nach Befestigungspunkt, Handhabung, Hängelänge, Logoansicht und Verpackung vergleichen.",
+      "keyword": "individuelle magnetische Golfhandtücher",
+      "cta": "HANDTUCH-REFERENZ SENDEN"
+    },
+    "towelSizes": {
+      "title": "Golfhandtuch-Größen: kompakt bis Caddie-Format | ZHONI",
+      "description": "Golfhandtücher nach Nutzfläche, Hängelänge, Faltung und Logo auswählen. Kompakte, alltägliche Bag- und große Caddie-Formate für Ihre Marke vergleichen.",
+      "keyword": "individuelle Golfhandtücher Größen",
+      "cta": "FORMATREFERENZ SENDEN"
+    },
+    "capRetail": {
+      "title": "Eigenmarken-Golfcaps: Innenlabels, Hangtags & Verkauf | ZHONI",
+      "description": "Golfcaps als Eigenmarke planen: Innenlabel, Schweißband, Nahtband, Hangtag, Artikelcode und Verpackung zu einem vollständigen Produkt verbinden.",
+      "keyword": "Golfcaps Eigenmarke",
+      "cta": "CAP- UND MARKENREFERENZEN SENDEN"
+    },
+    "visors": {
+      "title": "Individuelle Golfvisiere: Passform, Form und Logo | ZHONI",
+      "description": "Golfvisiere nach Fronthöhe, Schirm, Schweißband, Verstellung und Logofläche auswählen. Einen konkreten Produktbrief für Zielgruppe und Marke vorbereiten.",
+      "keyword": "Golfvisiere personalisieren",
+      "cta": "VISOR-REFERENZ SENDEN"
+    },
+    "plushFunction": {
+      "title": "Von der Figur zum individuellen Plüsch-Headcover | ZHONI",
+      "description": "Eine Charakterreferenz zum Golf-Headcover entwickeln: Innenraum, Öffnung, Schutzfutter, Formstützung, Proportionen und Handhabung zusammen planen.",
+      "keyword": "individuelle Plüsch Golf Headcover",
+      "cta": "FIGUR UND ZIELSCHLÄGER SENDEN"
     }
   }
 };

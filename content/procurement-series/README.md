@@ -1,6 +1,8 @@
-# Five procurement articles — maintained source
+# Procurement articles — maintained multilingual source
 
-The five English articles and twenty locale articles live here as UTF-8 Markdown.
+Ten English articles and forty locale articles live here as UTF-8 Markdown.
+The 2026-12-02 batch adds attachment and size guides for towels, private-label
+cap retail details, visor selection, and the character-to-headcover comparison.
 Only text between `ARTICLE START` and `ARTICLE END` is published. Frontmatter
 supplies search titles, descriptions and localized closing button text.
 
@@ -17,7 +19,12 @@ the target is unchanged. Update the affected translation before preparing again;
 an edited target is treated as an explicit acceptance of the current English source.
 This tracks revisions, not translation accuracy or semantic equivalence.
 
-`src/content/procurement-series.js` registers the five route families and catalog
+`src/content/procurement-series-config.js` maps stable article keys to exact source
+filenames, product families and URL slugs. Preparation reads this manifest, so a
+directory sort change cannot assign an article to the wrong route. Add each new
+article's Markdown in all five languages before preparation.
+
+`src/content/procurement-series.js` registers the route families and catalog
 entries. Each existing language chunk imports only its own dataset. The shared
 renderer maintains localized product links, form context and visible FAQ markup.
 

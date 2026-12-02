@@ -2,10 +2,11 @@ import { readFile, readdir, mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { stableHash } from "./engine.mjs";
+import { procurementSeries } from "../../src/content/procurement-series-config.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const locales = ["en", "ko", "fr-CA", "ja", "de"];
-const keys = ["towelRange", "towelLogos", "capReorders", "capVersions", "mascotRange"];
+const keys = Object.keys(procurementSeries);
 
 export function parseArticle(markdown) {
   const front = markdown.match(/^---\r?\n([\s\S]*?)\r?\n---/);
@@ -54,11 +55,12 @@ export async function prepareSeries() {
   for (const locale of locales) {
     const dir = path.join(root,"content/procurement-series",locale);
     const files = (await readdir(dir)).filter(file => file.endsWith(".md")).sort();
-    if (files.length !== keys.length) throw new Error(`${locale}: expected five source articles`);
+    if (files.length !== keys.length || keys.some(key => !files.includes(procurementSeries[key].sourceFile))) throw new Error(`${locale}: source files do not match the article manifest`);
     outputs[locale] = { locale, articles: {} }; metadata[locale] = {};
     for (let i=0;i<keys.length;i++) {
-      const parsed = parseArticle(await readFile(path.join(dir,files[i]),"utf8"));
-      if (!parsed.meta.seo_title || !parsed.meta.meta_description) throw new Error(`${locale}/${files[i]}: metadata missing`);
+      const file = procurementSeries[keys[i]].sourceFile;
+      const parsed = parseArticle(await readFile(path.join(dir,file),"utf8"));
+      if (!parsed.meta.seo_title || !parsed.meta.meta_description) throw new Error(`${locale}/${file}: metadata missing`);
       outputs[locale].articles[keys[i]] = parsed.article;
       metadata[locale][keys[i]] = { title: parsed.meta.seo_title, description: parsed.meta.meta_description, keyword: parsed.meta.primary_keyword ?? "", cta: parsed.meta.cta_label ?? "" };
     }
@@ -84,7 +86,7 @@ export async function prepareSeries() {
     sitemap = sitemap.replace("</urlset>",missing.map(route => `  <url><loc>https://zhonigolf.com${route.path}</loc></url>`).join("\n")+"\n</urlset>");
     await writeFile(sitemapPath,sitemap,"utf8");
   }
-  console.log("Prepared 25 articles from locale Markdown sources; no translation API or deployment used.");
+  console.log(`Prepared ${keys.length * locales.length} articles from locale Markdown sources; no translation API or deployment used.`);
 }
 export function nextTranslationState(previous, sourceHash, targetHash) {
   // Re-running preparation cannot silently accept an unchanged, stale translation.

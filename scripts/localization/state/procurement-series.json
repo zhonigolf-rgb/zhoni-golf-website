@@ -19,6 +19,26 @@
     "mascotRange": {
       "sourceHash": "1aa76fd34b48969c",
       "targetHash": "f23a04dd7c1db677"
+    },
+    "towelAttachments": {
+      "sourceHash": "87282f7cad8ede60",
+      "targetHash": "53d5bda08c3183c8"
+    },
+    "towelSizes": {
+      "sourceHash": "aeb1670b471f48db",
+      "targetHash": "8da601cfae243402"
+    },
+    "capRetail": {
+      "sourceHash": "d5c5f148a06e69b3",
+      "targetHash": "e0eafe502f7607b3"
+    },
+    "visors": {
+      "sourceHash": "260b9bdbc5234e9b",
+      "targetHash": "f8ed18a93edd4483"
+    },
+    "plushFunction": {
+      "sourceHash": "26a50f079f60239e",
+      "targetHash": "d48f092a6d785193"
     }
   },
   "fr-CA": {
@@ -41,6 +61,26 @@
     "mascotRange": {
       "sourceHash": "1aa76fd34b48969c",
       "targetHash": "d197d402a33f8318"
+    },
+    "towelAttachments": {
+      "sourceHash": "87282f7cad8ede60",
+      "targetHash": "6aec591f0a59f733"
+    },
+    "towelSizes": {
+      "sourceHash": "aeb1670b471f48db",
+      "targetHash": "2b8b468df50daa56"
+    },
+    "capRetail": {
+      "sourceHash": "d5c5f148a06e69b3",
+      "targetHash": "0f89ffa880fdb79a"
+    },
+    "visors": {
+      "sourceHash": "260b9bdbc5234e9b",
+      "targetHash": "2f45e18dc07948cd"
+    },
+    "plushFunction": {
+      "sourceHash": "26a50f079f60239e",
+      "targetHash": "d13b5baccc2350cf"
     }
   },
   "ja": {
@@ -63,6 +103,26 @@
     "mascotRange": {
       "sourceHash": "1aa76fd34b48969c",
       "targetHash": "7851ad1df5a38c73"
+    },
+    "towelAttachments": {
+      "sourceHash": "87282f7cad8ede60",
+      "targetHash": "078bb824e94edcf5"
+    },
+    "towelSizes": {
+      "sourceHash": "aeb1670b471f48db",
+      "targetHash": "a57f9dcf1614f61b"
+    },
+    "capRetail": {
+      "sourceHash": "d5c5f148a06e69b3",
+      "targetHash": "40dac37ff60335d0"
+    },
+    "visors": {
+      "sourceHash": "260b9bdbc5234e9b",
+      "targetHash": "ed5537ad19721990"
+    },
+    "plushFunction": {
+      "sourceHash": "26a50f079f60239e",
+      "targetHash": "ee7ddf84b1592759"
     }
   },
   "de": {
@@ -85,6 +145,26 @@
     "mascotRange": {
       "sourceHash": "1aa76fd34b48969c",
       "targetHash": "347f6c9bc62971cf"
+    },
+    "towelAttachments": {
+      "sourceHash": "87282f7cad8ede60",
+      "targetHash": "c556d289cca6089a"
+    },
+    "towelSizes": {
+      "sourceHash": "aeb1670b471f48db",
+      "targetHash": "87a7cbcd0bb749a2"
+    },
+    "capRetail": {
+      "sourceHash": "d5c5f148a06e69b3",
+      "targetHash": "07a33fcd55bfecbf"
+    },
+    "visors": {
+      "sourceHash": "260b9bdbc5234e9b",
+      "targetHash": "7603a552f6676852"
+    },
+    "plushFunction": {
+      "sourceHash": "26a50f079f60239e",
+      "targetHash": "dff0a12fcf77a555"
     }
   }
 }

@@ -1,3 +1,4 @@
+import { procurementSeries } from "../src/content/procurement-series-config.js";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -24,9 +25,9 @@ test("release audit verifies all routes and the reciprocal core guide network", 
   const report = auditRelease(root);
   assert.deepEqual(report.failures,[]);
   assert.equal(report.status,"PASS");
-  assert.equal(report.stats.routes,350);
+  assert.equal(report.stats.routes,325 + Object.keys(procurementSeries).length * 5);
   assert.equal(report.stats.coreProducts,15);
-  assert.equal(report.stats.guideReturnLinks,75);
+  assert.equal(report.stats.guideReturnLinks,50 + Object.keys(procurementSeries).length * 5);
   assert.equal(report.stats.planLinks,50);
 });
 
